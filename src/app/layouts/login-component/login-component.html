@@ -1,0 +1,41 @@
+<!-- login.component.html -->
+<div class="login-container">
+  <div class="branding">
+    <img src="../../../assets/images/logo.png" alt="Logo application" class="logo" />
+    <h1 class="title">Autozen</h1>
+  </div>
+
+  @if (error$ | async; as errorMsg) {
+    <app-danger-message [msg]="errorMsg"></app-danger-message>
+  }
+
+  <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="login-form">
+    <div class="form-field">
+      <label for="username">Nom d’utilisateur</label>
+      <input id="username" type="text" formControlName="username" />
+      @if (username?.touched && username?.invalid) {
+        <small class="error">
+          Le nom d’utilisateur est requis
+        </small>
+      }
+    </div>
+
+    <div class="form-field">
+      <label for="password">Mot de passe</label>
+      <input id="password" type="password" formControlName="password" />
+      @if (password?.touched && password?.invalid) {
+        <small class="error">
+          Le mot de passe est requis
+        </small>
+      }
+    </div>
+
+    <button type="submit" class="primary-btn" [disabled]="isLoading">
+      @if (isLoading) {
+        Connexion...
+      } @else {
+        Se connecter
+      }
+    </button>
+  </form>
+</div>

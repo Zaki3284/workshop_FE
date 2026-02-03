@@ -1,0 +1,80 @@
+/* navbar.component.scss */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #e0e0e0;   /* light grey background */
+  padding: 0.75rem 1.5rem;
+}
+
+.navbar a {
+  color: #000;           /* black text by default */
+  text-decoration: none;
+  margin: 0 0.75rem;
+  font-weight: 500;
+  transition: color 0.3s ease; /* smooth hover effect */
+}
+
+.navbar a:hover {
+  color: #2563eb;        /* blue on hover */
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo img {
+  width: 36px;
+  height: 36px;
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #000;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.logo img {
+  width: 30px;          /* adjust size as needed */
+  height: 30px;         /* keep equal width & height for perfect circle */
+  border-radius: 50%;    /* makes the image round */
+  border: 2px solid #333; /* optional: adds a border around the circle */
+  object-fit: cover;     /* ensures the image scales nicely */
+}
+
+.btn-logout {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  color: #333;
+  border-radius: 4px;
+  transition: background-color 0.2s, color 0.2s;
+  display: flex;
+  align-items: center;
+}
+
+.btn-logout:hover {
+  background-color: #dc3545;
+  color: #fff;
+}

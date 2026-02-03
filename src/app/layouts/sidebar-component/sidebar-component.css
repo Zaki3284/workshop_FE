@@ -1,0 +1,30 @@
+/* sidebar.component.scss */
+.sidebar {
+  height: 100%;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  margin-bottom: 1rem;
+}
+
+.menu a {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  color: #e5e7eb;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.menu a.active,
+.menu a:hover {
+  background: cornflowerblue;
+  color: #fff;
+  cursor: pointer;
+}

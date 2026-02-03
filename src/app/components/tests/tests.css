@@ -1,0 +1,32 @@
+.color-select {
+  display: flex;
+  flex-direction: column;
+  max-width: 250px;
+  margin: 1rem auto;
+  font-family: Arial, sans-serif;
+}
+
+.color-select label {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.color-select select {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #f9f9f9;
+  cursor: pointer;
+}
+
+.color-select select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.color-select p {
+  margin-top: 1rem;
+  color: #2563eb;
+  font-weight: 500;
+}

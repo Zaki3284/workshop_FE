@@ -1,0 +1,17 @@
+<!--<app-success-message [msg]="'Un message'"></app-success-message>-->
+<!--<app-danger-message [msg]="'Un autre message'"></app-danger-message>-->
+<div class="color-select">
+  <label for="color">Choisir une couleur :</label>
+  <select id="color" (change)="onColorChange($event)">
+    @for (c of colors(); track c.id) {
+      <option [value]="c.id">{{ c.lib }}</option>
+    }
+  </select>
+
+  @if (selectedColor()) {
+    <p>
+      ✅ Vous avez choisi :
+      <strong>{{ selectedColor()?.lib }}</strong>
+    </p>
+  }
+</div>

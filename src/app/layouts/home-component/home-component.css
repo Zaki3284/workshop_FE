@@ -1,0 +1,31 @@
+/* home.component.css */
+.layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.navbar {
+  flex: 0 0 auto;
+}
+
+.main {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.sidebar {
+  flex: 0 0 240px;
+  background: #1f2937; /* gris foncé */
+  color: #fff;
+  padding: 1rem;
+  box-shadow: inset -1px 0 0 #374151;
+}
+
+.content {
+  flex: 1;
+  padding: 1.5rem;
+  overflow-y: auto;
+  background: #f9fafb;
+}
